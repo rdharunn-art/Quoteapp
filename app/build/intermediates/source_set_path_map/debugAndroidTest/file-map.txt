@@ -1,0 +1,4 @@
+com.example.quoteapp.test.app-androidTest-0 C:\Users\dharu\QuoteApp\app\build\generated\res\resValues\androidTest\debug
+com.example.quoteapp.test.app-mergeDebugAndroidTestResources-1 C:\Users\dharu\QuoteApp\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.example.quoteapp.test.app-mergeDebugAndroidTestResources-2 C:\Users\dharu\QuoteApp\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.example.quoteapp.test.app-merged_res-3 C:\Users\dharu\QuoteApp\app\build\intermediates\merged_res\debugAndroidTest
